@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "slug": "ord-constitution-of-committee-for-reforms-in-cur-2026",
+    "type": "Orders",
+    "title": "Constitution of Committee for Reforms in Curriculum, Training and Examination Framework for Insurance Distrubution Personnel.pdf688 KB",
+    "entity": "Common",
+    "subtype": "—",
+    "status": "Existing",
+    "year": 2026,
+    "dept": "INT",
+    "refNo": "IRDAI/INT/ORD/MISC/166/12/2026",
+    "dateIssued": "2026-12-08",
+    "archived": false,
+    "sourceCategory": "Orders",
+    "aliases": [],
+    "subjects": [],
+    "attachments": 1,
+    "maintenance": [],
+    "lede": "Constitution of Committee for Reforms in Curriculum, Training and Examination Framework for Insurance Distrubution Personnel.pdf688 KB.",
+    "history": "Auto-classified by irdai_watcher on 2026-12-09.",
+    "relations": {},
+    "_source": {
+      "liferay_id": "10118324",
+      "detail_page": "https://irdai.gov.in/document-detail?documentId=10118324",
+      "pdf_links": [
+        "https://irdai.gov.in/documents/37343/365561/Constitution+of+Committee+for+Reforms+in+Curriculum%2C+Training+and+Examination+Framework+for+Insurance+Distrubution+Personnel.pdf/2d0a7475-e91c-46ea-84c5-897c78412334?version=1.0&t=1796734142572&download=true"
+      ],
+      "pdf_filenames": [
+        "Constitution of Committee for Reforms in Curriculum, Training and Examination Framework for Insurance Distrubution Personnel.pdf"
+      ],
+      "file_sizes": [
+        "688 KB"
+      ],
+      "source_page": "https://irdai.gov.in/orders1",
+      "first_seen": "2026-12-09T11:45:46.144331+00:00",
+      "last_seen": "2026-12-09T11:45:46.144331+00:00",
+      "pending_relations": []
+    }
+  }
+]
