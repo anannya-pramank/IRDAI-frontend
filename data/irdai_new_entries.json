@@ -1,1 +1,116 @@
-[]
+[
+  {
+    "slug": "cir-mode-of-remittance-of-annual-fees-by-insuran-2026",
+    "type": "Circulars",
+    "title": "Mode of remittance of Annual fees by Insurance Intermediaries through the designated online Fee portal of the Authority.pdf30 KB",
+    "entity": "Common",
+    "subtype": "—",
+    "status": "Existing",
+    "year": 2026,
+    "dept": null,
+    "refNo": null,
+    "dateIssued": "2026-12-31",
+    "archived": false,
+    "sourceCategory": "Circulars",
+    "aliases": [],
+    "subjects": [],
+    "attachments": 1,
+    "maintenance": [],
+    "lede": "Mode of remittance of Annual fees by Insurance Intermediaries through the designated online Fee portal of the Authority.pdf30 KB.",
+    "history": "Auto-classified by irdai_watcher on 2027-01-01.",
+    "relations": {},
+    "_source": {
+      "liferay_id": "10203192",
+      "detail_page": "https://irdai.gov.in/document-detail?documentId=10203192",
+      "pdf_links": [
+        "https://irdai.gov.in/documents/37343/365525/Mode+of+remittance+of+Annual+fees+by+Insurance+Intermediaries+through+the+designated+online+Fee+portal+of+the+Authority.pdf/b32ca8ce-8658-e80d-865f-6db5ac49ac62?version=1.0&t=1798726555332&download=true"
+      ],
+      "pdf_filenames": [
+        "Mode of remittance of Annual fees by Insurance Intermediaries through the designated online Fee portal of the Authority.pdf"
+      ],
+      "file_sizes": [
+        "30 KB"
+      ],
+      "source_page": "https://irdai.gov.in/circulars",
+      "first_seen": "2027-01-01T07:21:30.102403+00:00",
+      "last_seen": "2027-01-01T07:21:30.102403+00:00",
+      "pending_relations": []
+    }
+  },
+  {
+    "slug": "cir-clarification-regarding-applicability-of-tag-2026",
+    "type": "Circulars",
+    "title": "Clarification Regarding Applicability of Tagging Requirements under IRDAI (Insurance Intermediaries) (Amendment) Regulations, 2026.pdf199 KB",
+    "entity": "Common",
+    "subtype": "—",
+    "status": "Existing",
+    "year": 2026,
+    "dept": null,
+    "refNo": null,
+    "dateIssued": "2026-12-31",
+    "archived": false,
+    "sourceCategory": "Circulars",
+    "aliases": [],
+    "subjects": [],
+    "attachments": 1,
+    "maintenance": [],
+    "lede": "Clarification Regarding Applicability of Tagging Requirements under IRDAI (Insurance Intermediaries) (Amendment) Regulations, 2026.pdf199 KB.",
+    "history": "Auto-classified by irdai_watcher on 2027-01-01.",
+    "relations": {},
+    "_source": {
+      "liferay_id": "10201113",
+      "detail_page": "https://irdai.gov.in/document-detail?documentId=10201113",
+      "pdf_links": [
+        "https://irdai.gov.in/documents/37343/365525/Clarification+Regarding+Applicability+of+Tagging+Requirements+under+IRDAI+%28Insurance+Intermediaries%29+%28Amendment%29+Regulations%2C+2026.pdf/28c4e7e3-42c8-65e3-6ed5-7b9af4a7c5fd?version=1.0&t=1798722165582&download=true"
+      ],
+      "pdf_filenames": [
+        "Clarification Regarding Applicability of Tagging Requirements under IRDAI (Insurance Intermediaries) (Amendment) Regulations, 2026.pdf"
+      ],
+      "file_sizes": [
+        "199 KB"
+      ],
+      "source_page": "https://irdai.gov.in/circulars",
+      "first_seen": "2027-01-01T07:21:30.102403+00:00",
+      "last_seen": "2027-01-01T07:21:30.102403+00:00",
+      "pending_relations": []
+    }
+  },
+  {
+    "slug": "ord-extension-of-time-for-submission-of-the-expe-2026",
+    "type": "Orders",
+    "title": "Extension of time for submission of the Expert Committee’s report on responses to the consultation paper “Recalibrating Economics of Insurance Distribution”.pdf55 KB",
+    "entity": "Common",
+    "subtype": "—",
+    "status": "Existing",
+    "year": 2026,
+    "dept": "INT",
+    "refNo": "IRDAI/INT/ORD/MISC/178/12/2026",
+    "dateIssued": "2026-12-31",
+    "archived": false,
+    "sourceCategory": "Orders",
+    "aliases": [],
+    "subjects": [],
+    "attachments": 1,
+    "maintenance": [],
+    "lede": "Extension of time for submission of the Expert Committee’s report on responses to the consultation paper “Recalibrating Economics of Insurance Distribution”.pdf55 KB.",
+    "history": "Auto-classified by irdai_watcher on 2027-01-01.",
+    "relations": {},
+    "_source": {
+      "liferay_id": "10200366",
+      "detail_page": "https://irdai.gov.in/document-detail?documentId=10200366",
+      "pdf_links": [
+        "https://irdai.gov.in/documents/37343/365561/Extension+of+time+for+submission+of+the+Expert+Committee%E2%80%99s+report+on+responses+to+the+consultation+paper+%E2%80%9CRecalibrating+Economics+of+Insurance+Distribution%E2%80%9D.pdf/23cd9a7d-152a-4e48-8108-19b09e22f35d?version=1.1&t=1798714563384&download=true"
+      ],
+      "pdf_filenames": [
+        "Extension of time for submission of the Expert Committee’s report on responses to the consultation paper “Recalibrating Economics of Insurance Distribution”.pdf"
+      ],
+      "file_sizes": [
+        "55 KB"
+      ],
+      "source_page": "https://irdai.gov.in/orders1",
+      "first_seen": "2027-01-01T07:21:30.102403+00:00",
+      "last_seen": "2027-01-01T07:21:30.102403+00:00",
+      "pending_relations": []
+    }
+  }
+]
